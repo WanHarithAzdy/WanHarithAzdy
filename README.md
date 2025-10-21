@@ -35,8 +35,7 @@ I enjoy analyzing movies with psychological depth and moral ambiguity—*Shutter
 
 ## 📫 Let's Connect
 
-- 💼 [LinkedIn]([https://www.linkedin.com](https://www.linkedin.com/in/wan-harith-azdy-bin-wan-ismail-b09716264/))
-- https://www.linkedin.com/in/wan-harith-azdy-bin-wan-ismail-b09716264/
+- 💼 [LinkedIn]https://www.linkedin.com/in/wan-harith-azdy-bin-wan-ismail-b09716264/
 
 Feel free to explore my repositories and reach out if you’d like to collaborate or chat about IoT, edge computing, or tech strategy!
 
